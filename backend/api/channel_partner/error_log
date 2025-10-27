@@ -1,0 +1,10 @@
+[05-Oct-2025 20:37:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'name' cannot be null in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/channel_partner/channel_partner.php:94
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/channel_partner/channel_partner.php(94): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/channel_partner/channel_partner.php on line 94
+[05-Oct-2025 20:37:38 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'name' cannot be null in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/channel_partner/channel_partner.php:94
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/channel_partner/channel_partner.php(94): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/channel_partner/channel_partner.php on line 94

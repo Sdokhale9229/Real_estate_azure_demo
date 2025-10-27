@@ -1,0 +1,54 @@
+/* src/components/Notifications.css */
+
+.notification-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  margin-bottom: "50px";
+}
+
+.notification-container.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.notification {
+  display: flex;
+  align-items: center;
+  background-color: #323232;
+  color: #fff;
+  padding: 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  min-width: 300px;
+  max-width: 400px;
+  position: relative;
+}
+
+.notification-icon {
+  margin-right: 12px;
+  font-size: 24px;
+}
+
+.notification-message {
+  flex: 1;
+  font-size: 16px;
+}
+
+.notification-close {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px;
+  transition: color 0.3s ease;
+}
+
+.notification-close:hover {
+  color: #ccc;
+}

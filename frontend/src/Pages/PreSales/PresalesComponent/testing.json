@@ -1,0 +1,134 @@
+// Request Body for Add Broker Api
+
+{
+    "name": "Vishal Chauhan",
+    "firmName": "amdfhlsdkhflksdh",
+    "contact": "7082069572",
+    "address": "Chandigarh Sector 61",
+    "city": "Mohali",
+    "state": "Punjab",
+    "country": "India",
+    "pincode": "160062",
+    "brokerage": "5"
+}
+
+
+
+// Request Body for Add Lead API
+
+{
+	"name": "Vishal Thakur",
+	"contact": "7082069572",
+	"assigned_to_id": 111111,
+	"email": "thakurVishal@gmail.com",
+	"country": "India",
+	"state": "Punjab",
+	"city": "Mohali",
+	"status": "New Lead",
+	"property": "DLF Heights",
+	"source": "Broker",
+	"configuration": "1 BHK",
+	"brokerDetails": {
+		"id": 7,
+		"name": "Rajesh Kumar",
+		"firmName": "Kumar & Associates",
+		"contact": "9876543210"
+	},
+	"source_name": "broker"
+}
+
+
+// Request Body for Bulk Add Flat API
+
+{
+  "property_id": 79,
+  "bulk_flats": [
+    {
+      "flat_details": {
+        "wing_id": "1",
+        "flat_no": "101",
+        "floor": "1",
+        "carpet_area": "850",
+        "sales_area": "950",
+        "facing": "North",
+        "balcony": "Yes",
+        "balcony_area": 80,
+        "configuration": "2BHK",
+        "status": "Available"
+      },
+      "flat_cost_list": [
+        {
+          "flat_cost_title": "Base Price",
+          "flat_cost_type": "Fixed",
+          "amount": "5000000"
+        },
+        {
+          "flat_cost_title": "Parking Charges",
+          "flat_cost_type": "Fixed",
+          "amount": "200000"
+        }
+      ]
+    },
+    {
+      "flat_details": {
+        "wing_id": "1",
+        "flat_no": "102",
+        "floor": "1",
+        "carpet_area": "1200",
+        "sales_area": "1350",
+        "facing": "East",
+        "balcony": "Yes",
+        "balcony_area": 100,
+        "configuration": "3BHK",
+        "status": "Available"
+      },
+      "flat_cost_list": [
+        {
+          "flat_cost_title": "Base Price",
+          "flat_cost_type": "Fixed",
+          "amount": "7500000"
+        },
+        {
+          "flat_cost_title": "Parking Charges",
+          "flat_cost_type": "Fixed",
+          "amount": "200000"
+        }
+      ]
+    },
+    {
+      "flat_details": {
+        "wing_id": "2",
+        "flat_no": "201",
+        "floor": "2",
+        "carpet_area": "650",
+        "sales_area": "750",
+        "facing": "South",
+        "balcony": "No",
+        "balcony_area": 0,
+        "configuration": "1BHK",
+        "status": "Available"
+      },
+      "flat_cost_list": [
+        {
+          "flat_cost_title": "Base Price",
+          "flat_cost_type": "Fixed",
+          "amount": "3500000"
+        }
+      ]
+    }
+  ]
+}
+
+// Request Body of Post Api for Add Payment Plan/Scheme 
+{
+	"property_id": 79,
+	"selectType": "Payment Plan",
+	"planName": "Diwali",
+	"slabs": [
+		{
+			"title": "Diwali Offer",
+			"percent": 5,
+			"costType": "Testimonial"
+		}
+	]
+}

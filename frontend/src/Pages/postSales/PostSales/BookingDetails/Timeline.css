@@ -1,0 +1,72 @@
+.timeline-container {
+  width: 300px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-top: 15px;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+
+}
+
+.timeline-date {
+  flex: 1;
+  text-align: right;
+  margin-right: 20px;
+  color: #555;
+}
+
+.timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 20px;
+  position: relative;
+  
+}
+
+.circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 14px;
+}
+
+.circle.completed {
+  background-color: green;
+}
+
+.circle.pending {
+  background-color: red;
+}
+
+.line {
+  width: 2px;
+  height: 80px;
+  background-color: green;
+}
+
+.line.pending {
+  background-color: red;
+}
+
+.timeline-details {
+  flex: 2;
+}
+
+.title {
+  font-weight: bold;
+  margin-bottom: 15px;
+}

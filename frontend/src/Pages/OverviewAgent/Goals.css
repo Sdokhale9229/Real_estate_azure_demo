@@ -1,0 +1,89 @@
+.goals-container {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 89%;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  height: 300px;
+}
+
+.goals-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.goals-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.goals-header .settings-icon {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Dotted circle around the percentage */
+.dotted-circle {
+  width: 165px;
+  height: 160px;
+  position: relative;
+  margin: 0 auto;
+}
+
+.dotted-circle::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  background: conic-gradient(#5865f2 calc(var(--progress) * 1%), transparent 0);
+  mask-image: radial-gradient(
+    farthest-side,
+    transparent calc(60% - 2px),
+    white calc(60% - 1px)
+  );
+}
+
+.dotted-circle-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.percentage-text {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.income-statistics {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.income-statistics div {
+  text-align: center;
+}
+
+.income-statistics div .amount {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.income-statistics div p {
+  font-size: 12px;
+  color: gray;
+}
+
+.income-icon {
+  font-size: 18px;
+  color: #5865f2;
+}

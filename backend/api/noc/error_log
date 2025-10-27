@@ -1,0 +1,10 @@
+[13-Oct-2025 15:17:47 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`uponlcln_realestate_UAT`.`customer_noc`, CONSTRAINT `customer_noc_ibfk_1` FOREIGN KEY (`customer_id`) REFERENCES `customer` (`customer_id`)) in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/noc/noc.php:65
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/noc/noc.php(65): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/noc/noc.php on line 65
+[15-Oct-2025 22:35:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'cust27-Cancelled' for key 'unique_active_noc' in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/noc/noc.php:57
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/noc/noc.php(57): mysqli_stmt_execute(Object(mysqli_stmt))
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/noc/noc.php on line 57

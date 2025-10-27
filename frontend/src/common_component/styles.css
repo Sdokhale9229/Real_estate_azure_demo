@@ -1,0 +1,30 @@
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  .u-spinner {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #ccc;
+    border-top-color: #007bff;
+    border-radius: 100% 100% 0 0;
+    animation: spin 1s linear infinite;
+    position: relative;
+  }
+  
+  .u-spinner::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 10px;
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transform: translate(-50%, -50%);
+  }
+  

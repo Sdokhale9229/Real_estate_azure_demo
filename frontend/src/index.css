@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  position: relative;
+}
+
+/* For WebKit browsers (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 8px; /* Width of the scrollbar */
+  height: 8px; /* Height of the scrollbar (for horizontal scrollbars) */
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4ff; /* Background of the scrollbar track */
+  background: #f3f4ff; /* Background of the scrollbar track */
+  border-radius: 10px; /* Optional: Rounding the edges of the track */
+  cursor: pointer;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #6e76e5 !important; /* Color of the scrollbar handle */
+  border-radius: 10px; /* Optional: Rounding the edges of the scrollbar handle */
+  /* border: 2px solid black; */
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  cursor: pointer;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #555; /* Color when hovering over the scrollbar handle */
+}

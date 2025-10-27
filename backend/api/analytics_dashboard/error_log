@@ -1,0 +1,22 @@
+[24-Oct-2025 14:55:49 UTC] PHP Warning:  include(../../db_no_redirect.php): Failed to open stream: No such file or directory in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_api.php on line 3
+[24-Oct-2025 14:55:49 UTC] PHP Warning:  include(): Failed opening '../../db_no_redirect.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_api.php on line 3
+[24-Oct-2025 14:55:49 UTC] PHP Warning:  Undefined variable $conn in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_api.php on line 20
+[24-Oct-2025 14:55:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_api.php:51
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_api.php(20): handleGet(NULL)
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_api.php on line 51
+[24-Oct-2025 15:18:22 UTC] PHP Warning:  include(../../db_no_redirect.php): Failed to open stream: No such file or directory in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/customer_chart_api.php on line 3
+[24-Oct-2025 15:18:22 UTC] PHP Warning:  include(): Failed opening '../../db_no_redirect.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/customer_chart_api.php on line 3
+[24-Oct-2025 15:18:22 UTC] PHP Warning:  Undefined variable $conn in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/customer_chart_api.php on line 28
+[24-Oct-2025 15:18:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/customer_chart_api.php:28
+Stack trace:
+#0 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/customer_chart_api.php on line 28
+[24-Oct-2025 15:23:49 UTC] PHP Warning:  include(../../db_no_redirect.php): Failed to open stream: No such file or directory in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_monthly_chart_api.php on line 3
+[24-Oct-2025 15:23:49 UTC] PHP Warning:  include(): Failed opening '../../db_no_redirect.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_monthly_chart_api.php on line 3
+[24-Oct-2025 15:23:49 UTC] PHP Warning:  Undefined variable $conn in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_monthly_chart_api.php on line 26
+[24-Oct-2025 15:23:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_monthly_chart_api.php:26
+Stack trace:
+#0 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/analytics_dashboard/transactions_monthly_chart_api.php on line 26

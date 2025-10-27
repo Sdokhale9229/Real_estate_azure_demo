@@ -1,0 +1,12 @@
+[14-Oct-2025 16:59:35 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '27AAAAA0000A1Z5' for key 'gstin' in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php:99
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php(99): mysqli_stmt->execute()
+#1 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php(34): handlePost(Object(mysqli))
+#2 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php on line 99
+[14-Oct-2025 16:59:44 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '27AAAAA0000A1Z5' for key 'gstin' in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php:99
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php(99): mysqli_stmt->execute()
+#1 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php(34): handlePost(Object(mysqli))
+#2 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/gst/tax_rates.php on line 99

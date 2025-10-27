@@ -1,0 +1,356 @@
+[04-Jul-2025 10:40:10 Asia/Kolkata] paramString: ?agents=0505494410001
+[04-Jul-2025 10:45:54 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751606139.120042 
+[04-Jul-2025 10:45:54 Asia/Kolkata] CALL API RESPONSE : [{"id":1314683635,"user_id":549441,"client_id":null,"call_id":"1751606139.120042","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051","state":"Answered","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0000e2bc","created_at":"2025-07-04 16:15:39","sip_domain":"10.104.80.129","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:15","agent_name":"","customer_number":"09819309051"}]
+[04-Jul-2025 10:45:54 Asia/Kolkata] Answered
+[04-Jul-2025 10:45:54 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Answered, customer_number is 09819309051, return state is Answered
+[04-Jul-2025 10:45:54 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1314683635
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1751606139.120042
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051
+            [state] => Answered
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0000e2bc
+            [created_at] => 2025-07-04 16:15:39
+            [sip_domain] => 10.104.80.129
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:15
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[04-Jul-2025 10:45:54 Asia/Kolkata] entry updated for 1751606139.120042
+[04-Jul-2025 10:45:55 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751606139.120042 
+[04-Jul-2025 10:45:55 Asia/Kolkata] CALL API RESPONSE : [{"id":1314683635,"user_id":549441,"client_id":null,"call_id":"1751606139.120042","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051","state":"Answered","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0000e2bc","created_at":"2025-07-04 16:15:39","sip_domain":"10.104.80.129","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:16","agent_name":"","customer_number":"09819309051"}]
+[04-Jul-2025 10:45:55 Asia/Kolkata] Answered
+[04-Jul-2025 10:45:55 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Answered, customer_number is 09819309051, return state is Answered
+[04-Jul-2025 10:45:55 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1314683635
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1751606139.120042
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051
+            [state] => Answered
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0000e2bc
+            [created_at] => 2025-07-04 16:15:39
+            [sip_domain] => 10.104.80.129
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:16
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[04-Jul-2025 10:45:55 Asia/Kolkata] entry updated for 1751606139.120042
+[04-Jul-2025 10:46:05 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751606139.120042 
+[04-Jul-2025 10:46:05 Asia/Kolkata] CALL API RESPONSE : [{"id":1314683635,"user_id":549441,"client_id":null,"call_id":"1751606139.120042","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051","state":"Answered","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0000e2bc","created_at":"2025-07-04 16:15:39","sip_domain":"10.104.80.129","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:26","agent_name":"","customer_number":"09819309051"}]
+[04-Jul-2025 10:46:05 Asia/Kolkata] Answered
+[04-Jul-2025 10:46:05 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Answered, customer_number is 09819309051, return state is Answered
+[04-Jul-2025 10:46:05 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1314683635
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1751606139.120042
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051
+            [state] => Answered
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0000e2bc
+            [created_at] => 2025-07-04 16:15:39
+            [sip_domain] => 10.104.80.129
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:26
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[04-Jul-2025 10:46:05 Asia/Kolkata] entry updated for 1751606139.120042
+[04-Jul-2025 10:46:16 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751606139.120042 
+[04-Jul-2025 10:46:16 Asia/Kolkata] CALL API RESPONSE : [{"id":1314683635,"user_id":549441,"client_id":null,"call_id":"1751606139.120042","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051,+919819309051","state":"Answered","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0000e2bc","created_at":"2025-07-04 16:15:39","sip_domain":"10.104.80.129","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:37","agent_name":"","customer_number":"09819309051"}]
+[04-Jul-2025 10:46:16 Asia/Kolkata] Answered
+[04-Jul-2025 10:46:16 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Answered, customer_number is 09819309051, return state is Answered
+[04-Jul-2025 10:46:16 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1314683635
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1751606139.120042
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051,+919819309051
+            [state] => Answered
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0000e2bc
+            [created_at] => 2025-07-04 16:15:39
+            [sip_domain] => 10.104.80.129
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:37
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[04-Jul-2025 10:46:16 Asia/Kolkata] entry updated for 1751606139.120042
+[04-Jul-2025 10:46:26 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751606139.120042 
+[04-Jul-2025 10:46:26 Asia/Kolkata] CALL API RESPONSE : []
+[04-Jul-2025 10:46:26 Asia/Kolkata] not received
+[04-Jul-2025 10:46:26 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[04-Jul-2025 10:46:26 Asia/Kolkata] Array
+(
+)
+
+[04-Jul-2025 10:46:26 Asia/Kolkata] entry deleted for 1751606139.120042
+[04-Jul-2025 15:08:00 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751621865.1025971 
+[04-Jul-2025 15:08:00 Asia/Kolkata] CALL API RESPONSE : []
+[04-Jul-2025 15:08:00 Asia/Kolkata] not received
+[04-Jul-2025 15:08:00 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[04-Jul-2025 15:08:00 Asia/Kolkata] Array
+(
+)
+
+[04-Jul-2025 15:08:00 Asia/Kolkata] entry deleted for 1751621865.1025971
+[04-Jul-2025 15:20:30 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1751622615.1176708 
+[04-Jul-2025 15:20:30 Asia/Kolkata] CALL API RESPONSE : []
+[04-Jul-2025 15:20:30 Asia/Kolkata] not received
+[04-Jul-2025 15:20:30 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[04-Jul-2025 15:20:30 Asia/Kolkata] Array
+(
+)
+
+[04-Jul-2025 15:20:30 Asia/Kolkata] entry deleted for 1751622615.1176708
+[04-Jul-2025 15:20:30 Asia/Kolkata] Entry not found for7005547813
+[04-Jul-2025 15:21:27 Asia/Kolkata] paramString: ?agents=0505494410001
+[12-Jul-2025 10:32:53 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1752296558.1214894 
+[12-Jul-2025 10:32:53 Asia/Kolkata] CALL API RESPONSE : []
+[12-Jul-2025 10:32:53 Asia/Kolkata] not received
+[12-Jul-2025 10:32:53 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[12-Jul-2025 10:32:53 Asia/Kolkata] Array
+(
+)
+
+[12-Jul-2025 10:32:53 Asia/Kolkata] entry deleted for 1752296558.1214894
+[12-Jul-2025 10:32:54 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1752296558.1214894 
+[12-Jul-2025 10:32:54 Asia/Kolkata] CALL API RESPONSE : []
+[12-Jul-2025 10:32:54 Asia/Kolkata] not received
+[12-Jul-2025 10:32:54 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[12-Jul-2025 10:32:54 Asia/Kolkata] Array
+(
+)
+
+[12-Jul-2025 10:32:54 Asia/Kolkata] entry deleted for 1752296558.1214894
+[18-Jul-2025 14:46:23 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1752830168.1001461 
+[18-Jul-2025 14:46:23 Asia/Kolkata] CALL API RESPONSE : []
+[18-Jul-2025 14:46:23 Asia/Kolkata] not received
+[18-Jul-2025 14:46:23 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[18-Jul-2025 14:46:23 Asia/Kolkata] Array
+(
+)
+
+[18-Jul-2025 14:46:23 Asia/Kolkata] entry deleted for 1752830168.1001461
+[18-Jul-2025 14:46:23 Asia/Kolkata] Entry not found for7005547813
+[08-Aug-2025 10:25:25 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1754628910.930655 
+[08-Aug-2025 10:25:25 Asia/Kolkata] CALL API RESPONSE : []
+[08-Aug-2025 10:25:25 Asia/Kolkata] not received
+[08-Aug-2025 10:25:25 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[08-Aug-2025 10:25:25 Asia/Kolkata] Array
+(
+)
+
+[08-Aug-2025 10:25:25 Asia/Kolkata] entry deleted for 1754628910.930655
+[08-Aug-2025 10:25:25 Asia/Kolkata] Entry not found for7005547813
+[09-Aug-2025 10:01:20 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1754713866.1116179 
+[09-Aug-2025 10:01:20 Asia/Kolkata] CALL API RESPONSE : [{"id":1731393624,"user_id":549441,"client_id":null,"call_id":"1754713866.1116179","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051","state":"Ringing","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0007cbe3","created_at":"2025-08-09 15:31:06","sip_domain":"10.104.80.108","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:14","agent_name":"","customer_number":"09819309051"}]
+[09-Aug-2025 10:01:20 Asia/Kolkata] Ringing
+[09-Aug-2025 10:01:20 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Ringing, customer_number is 09819309051, return state is Ringing
+[09-Aug-2025 10:01:20 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1731393624
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1754713866.1116179
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051
+            [state] => Ringing
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0007cbe3
+            [created_at] => 2025-08-09 15:31:06
+            [sip_domain] => 10.104.80.108
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:14
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[09-Aug-2025 10:01:20 Asia/Kolkata] entry updated for 1754713866.1116179
+[09-Aug-2025 10:01:22 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1754713866.1116179 
+[09-Aug-2025 10:01:22 Asia/Kolkata] CALL API RESPONSE : [{"id":1731393624,"user_id":549441,"client_id":null,"call_id":"1754713866.1116179","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051","state":"Ringing","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0007cbe3","created_at":"2025-08-09 15:31:06","sip_domain":"10.104.80.108","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:16","agent_name":"","customer_number":"09819309051"}]
+[09-Aug-2025 10:01:22 Asia/Kolkata] Ringing
+[09-Aug-2025 10:01:22 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Ringing, customer_number is 09819309051, return state is Ringing
+[09-Aug-2025 10:01:22 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1731393624
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1754713866.1116179
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051
+            [state] => Ringing
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0007cbe3
+            [created_at] => 2025-08-09 15:31:06
+            [sip_domain] => 10.104.80.108
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:16
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[09-Aug-2025 10:01:22 Asia/Kolkata] entry updated for 1754713866.1116179
+[09-Aug-2025 10:01:24 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1754713866.1116179 
+[09-Aug-2025 10:01:24 Asia/Kolkata] CALL API RESPONSE : [{"id":1731393624,"user_id":549441,"client_id":null,"call_id":"1754713866.1116179","direction":2,"source":"+917005547813","type":"click-to-call","did":"+918065211210","multiple_destination_type":"c2c","multiple_destination_name":"PJSIP\/+09819309051","destination":"+919819309051","state":"Ringing","queue_state":null,"channel_id":"PJSIP\/LOTUS-00918065211234_671f91d876024-0007cbe3","created_at":"2025-08-09 15:31:06","sip_domain":"10.104.80.108","broadcast_id":null,"broadcast_no":null,"call_time":"00:00:18","agent_name":"","customer_number":"09819309051"}]
+[09-Aug-2025 10:01:24 Asia/Kolkata] Ringing
+[09-Aug-2025 10:01:24 Asia/Kolkata] stateInt is 1, customerNumberInt is 1, state is Ringing, customer_number is 09819309051, return state is Ringing
+[09-Aug-2025 10:01:24 Asia/Kolkata] Array
+(
+    [0] => Array
+        (
+            [id] => 1731393624
+            [user_id] => 549441
+            [client_id] => 
+            [call_id] => 1754713866.1116179
+            [direction] => 2
+            [source] => +917005547813
+            [type] => click-to-call
+            [did] => +918065211210
+            [multiple_destination_type] => c2c
+            [multiple_destination_name] => PJSIP/+09819309051
+            [destination] => +919819309051
+            [state] => Ringing
+            [queue_state] => 
+            [channel_id] => PJSIP/LOTUS-00918065211234_671f91d876024-0007cbe3
+            [created_at] => 2025-08-09 15:31:06
+            [sip_domain] => 10.104.80.108
+            [broadcast_id] => 
+            [broadcast_no] => 
+            [call_time] => 00:00:18
+            [agent_name] => 
+            [customer_number] => 09819309051
+        )
+
+)
+
+[09-Aug-2025 10:01:24 Asia/Kolkata] entry updated for 1754713866.1116179
+[09-Aug-2025 10:01:26 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1754713866.1116179 
+[09-Aug-2025 10:01:26 Asia/Kolkata] CALL API RESPONSE : []
+[09-Aug-2025 10:01:26 Asia/Kolkata] not received
+[09-Aug-2025 10:01:26 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[09-Aug-2025 10:01:26 Asia/Kolkata] Array
+(
+)
+
+[09-Aug-2025 10:01:26 Asia/Kolkata] entry deleted for 1754713866.1116179
+[02-Sep-2025 13:04:54 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1755172867.1297257 
+[02-Sep-2025 13:04:54 Asia/Kolkata] CALL API RESPONSE : []
+[02-Sep-2025 13:04:54 Asia/Kolkata] not received
+[02-Sep-2025 13:04:54 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[02-Sep-2025 13:04:54 Asia/Kolkata] Array
+(
+)
+
+[02-Sep-2025 13:04:54 Asia/Kolkata] entry deleted for 1755172867.1297257
+[02-Sep-2025 13:04:55 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1755172867.1297257 
+[02-Sep-2025 13:04:55 Asia/Kolkata] CALL API RESPONSE : []
+[02-Sep-2025 13:04:55 Asia/Kolkata] not received
+[02-Sep-2025 13:04:55 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[02-Sep-2025 13:04:55 Asia/Kolkata] Array
+(
+)
+
+[02-Sep-2025 13:04:55 Asia/Kolkata] entry deleted for 1755172867.1297257
+[21-Sep-2025 11:48:39 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$call_id in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/calling/initiate.php on line 49
+[21-Sep-2025 11:48:53 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1756798479.269292 
+[21-Sep-2025 11:48:53 Asia/Kolkata] CALL API RESPONSE : {"success":false,"message":"Looks like your account is not active. Please contact our customer support team to activate your account."}
+[21-Sep-2025 11:48:53 Asia/Kolkata] not received
+[21-Sep-2025 11:48:53 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[21-Sep-2025 11:48:53 Asia/Kolkata] Array
+(
+    [success] => 
+    [message] => Looks like your account is not active. Please contact our customer support team to activate your account.
+)
+
+[21-Sep-2025 11:48:53 Asia/Kolkata] entry deleted for 1756798479.269292
+[21-Sep-2025 11:48:54 Asia/Kolkata] CALL API REQUEST https://api-smartflo.tatateleservices.com/v1/live_calls?call_id=1756798479.269292 
+[21-Sep-2025 11:48:54 Asia/Kolkata] CALL API RESPONSE : {"success":false,"message":"Looks like your account is not active. Please contact our customer support team to activate your account."}
+[21-Sep-2025 11:48:54 Asia/Kolkata] not received
+[21-Sep-2025 11:48:54 Asia/Kolkata] stateInt is 0, customerNumberInt is 0, state is , customer_number is , return state is Disconnected
+[21-Sep-2025 11:48:54 Asia/Kolkata] Array
+(
+    [success] => 
+    [message] => Looks like your account is not active. Please contact our customer support team to activate your account.
+)
+
+[21-Sep-2025 11:48:54 Asia/Kolkata] entry deleted for 1756798479.269292

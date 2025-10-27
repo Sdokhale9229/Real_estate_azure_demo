@@ -1,0 +1,931 @@
+[04-Jul-2025 12:54:19 UTC] GET request for /productivity
+[04-Jul-2025 18:24:19 Asia/Kolkata] Year selected for productivity 2025
+[04-Jul-2025 18:24:19 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[04-Jul-2025 18:24:19 Asia/Kolkata] Query result for /productivity: {}
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[04-Jul-2025 18:24:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[04-Jul-2025 18:24:50 Asia/Kolkata] select emp_id,ename from employee is the query 
+[04-Jul-2025 18:24:50 Asia/Kolkata] get is working but error
+[04-Jul-2025 18:24:51 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[31-Jul-2025 08:18:56 UTC] GET request for /productivity
+[31-Jul-2025 13:48:56 Asia/Kolkata] Year selected for productivity 2025
+[31-Jul-2025 13:48:56 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[31-Jul-2025 13:48:56 Asia/Kolkata] Query result for /productivity: {}
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[31-Jul-2025 13:48:56 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 04:36:07 UTC] GET request for /productivity
+[09-Aug-2025 10:06:07 Asia/Kolkata] Year selected for productivity 2025
+[09-Aug-2025 10:06:07 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[09-Aug-2025 10:06:07 Asia/Kolkata] Query result for /productivity: {}
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 10:06:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 05:01:58 UTC] GET request for /productivity
+[09-Aug-2025 10:31:58 Asia/Kolkata] Year selected for productivity 2025
+[09-Aug-2025 10:31:58 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[09-Aug-2025 10:31:58 Asia/Kolkata] Query result for /productivity: {}
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 10:31:58 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 07:46:43 UTC] GET request for /productivity
+[09-Aug-2025 13:16:43 Asia/Kolkata] Year selected for productivity 2025
+[09-Aug-2025 13:16:43 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[09-Aug-2025 13:16:43 Asia/Kolkata] Query result for /productivity: {}
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[09-Aug-2025 13:16:43 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[11-Aug-2025 05:48:13 UTC] GET request for /productivity
+[11-Aug-2025 11:18:13 Asia/Kolkata] Year selected for productivity 2025
+[11-Aug-2025 11:18:13 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[11-Aug-2025 11:18:13 Asia/Kolkata] Query result for /productivity: {}
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[11-Aug-2025 11:18:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[11-Aug-2025 11:18:19 Asia/Kolkata] select emp_id,ename from employee is the query 
+[11-Aug-2025 11:18:19 Asia/Kolkata] get is working but error
+[11-Aug-2025 11:18:19 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[11-Aug-2025 05:48:22 UTC] GET request for /productivity
+[11-Aug-2025 11:18:22 Asia/Kolkata] Year selected for productivity 2025
+[11-Aug-2025 11:18:22 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[11-Aug-2025 11:18:22 Asia/Kolkata] Query result for /productivity: {}
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[11-Aug-2025 11:18:22 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 13:15:19 UTC] GET request for /productivity
+[14-Aug-2025 18:45:19 Asia/Kolkata] Year selected for productivity 2025
+[14-Aug-2025 18:45:19 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[14-Aug-2025 18:45:19 Asia/Kolkata] Query result for /productivity: {}
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:45:19 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:50:23 Asia/Kolkata] select emp_id,ename from employee is the query 
+[14-Aug-2025 18:50:23 Asia/Kolkata] get is working but error
+[14-Aug-2025 18:50:24 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[14-Aug-2025 13:20:37 UTC] GET request for /productivity
+[14-Aug-2025 18:50:37 Asia/Kolkata] Year selected for productivity 2025
+[14-Aug-2025 18:50:37 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[14-Aug-2025 18:50:37 Asia/Kolkata] Query result for /productivity: {}
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:50:39 Asia/Kolkata] select emp_id,ename from employee is the query 
+[14-Aug-2025 18:50:39 Asia/Kolkata] get is working but error
+[14-Aug-2025 18:50:40 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[14-Aug-2025 13:22:57 UTC] GET request for /productivity
+[14-Aug-2025 18:52:57 Asia/Kolkata] Year selected for productivity 2025
+[14-Aug-2025 18:52:57 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[14-Aug-2025 18:52:57 Asia/Kolkata] Query result for /productivity: {}
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[14-Aug-2025 18:52:57 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[14-Aug-2025 18:52:59 Asia/Kolkata] select emp_id,ename from employee is the query 
+[14-Aug-2025 18:52:59 Asia/Kolkata] get is working but error
+[14-Aug-2025 18:52:59 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[14-Aug-2025 19:23:29 Asia/Kolkata] select emp_id,ename from employee is the query 
+[14-Aug-2025 19:23:29 Asia/Kolkata] get is working but error
+[14-Aug-2025 19:23:29 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[29-Aug-2025 07:52:46 UTC] GET request for /productivity
+[29-Aug-2025 13:22:46 Asia/Kolkata] Year selected for productivity 2025
+[29-Aug-2025 13:22:46 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[29-Aug-2025 13:22:46 Asia/Kolkata] Query result for /productivity: {}
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:22:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 07:53:16 UTC] GET request for /productivity
+[29-Aug-2025 13:23:16 Asia/Kolkata] Year selected for productivity 2025
+[29-Aug-2025 13:23:16 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[29-Aug-2025 13:23:16 Asia/Kolkata] Query result for /productivity: {}
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 93
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 89
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 81
+[29-Aug-2025 13:23:16 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_demo_realestate_backend/api/activities/activity_productivity.php on line 85
+[05-Sep-2025 11:51:23 UTC] GET request for /productivity
+[05-Sep-2025 17:21:23 Asia/Kolkata] Year selected for productivity 2025
+[05-Sep-2025 17:21:23 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[05-Sep-2025 17:21:23 Asia/Kolkata] Query result for /productivity: {}
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[05-Sep-2025 17:21:23 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[06-Sep-2025 06:20:13 UTC] GET request for /productivity
+[06-Sep-2025 11:50:13 Asia/Kolkata] Year selected for productivity 2025
+[06-Sep-2025 11:50:13 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[06-Sep-2025 11:50:13 Asia/Kolkata] Query result for /productivity: {}
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[06-Sep-2025 11:50:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[09-Sep-2025 13:01:35 UTC] GET request for /productivity
+[09-Sep-2025 18:31:35 Asia/Kolkata] Year selected for productivity 2025
+[09-Sep-2025 18:31:35 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[09-Sep-2025 18:31:35 Asia/Kolkata] Query result for /productivity: {}
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[09-Sep-2025 18:31:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[09-Sep-2025 18:31:37 Asia/Kolkata] select emp_id,ename from employee is the query 
+[09-Sep-2025 18:31:37 Asia/Kolkata] get is working but error
+[09-Sep-2025 18:31:38 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[09-Sep-2025 18:31:51 Asia/Kolkata] select emp_id,ename from employee is the query 
+[09-Sep-2025 18:31:51 Asia/Kolkata] get is working but error
+[09-Sep-2025 18:31:51 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[21-Sep-2025 06:36:13 UTC] GET request for /productivity
+[21-Sep-2025 12:06:13 Asia/Kolkata] Year selected for productivity 2025
+[21-Sep-2025 12:06:13 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[21-Sep-2025 12:06:13 Asia/Kolkata] Query result for /productivity: {}
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[21-Sep-2025 12:06:13 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[21-Sep-2025 12:06:24 Asia/Kolkata] select emp_id,ename from employee is the query 
+[21-Sep-2025 12:06:24 Asia/Kolkata] get is working but error
+[21-Sep-2025 12:06:24 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[29-Sep-2025 07:06:53 UTC] GET request for /productivity
+[29-Sep-2025 12:36:53 Asia/Kolkata] Year selected for productivity 2025
+[29-Sep-2025 12:36:53 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[29-Sep-2025 12:36:53 Asia/Kolkata] Query result for /productivity: {}
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[29-Sep-2025 12:36:53 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 06:49:33 UTC] GET request for /productivity
+[08-Oct-2025 12:19:33 Asia/Kolkata] Year selected for productivity 2025
+[08-Oct-2025 12:19:33 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[08-Oct-2025 12:19:33 Asia/Kolkata] Query result for /productivity: {}
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:33 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:35 Asia/Kolkata] select emp_id,ename from employee is the query 
+[08-Oct-2025 12:19:35 Asia/Kolkata] get is working but error
+[08-Oct-2025 12:19:35 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[08-Oct-2025 06:49:47 UTC] GET request for /productivity
+[08-Oct-2025 12:19:47 Asia/Kolkata] Year selected for productivity 2025
+[08-Oct-2025 12:19:47 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[08-Oct-2025 12:19:47 Asia/Kolkata] Query result for /productivity: {}
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[08-Oct-2025 12:19:47 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[08-Oct-2025 12:19:50 Asia/Kolkata] select emp_id,ename from employee is the query 
+[08-Oct-2025 12:19:50 Asia/Kolkata] get is working but error
+[08-Oct-2025 12:19:50 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[14-Oct-2025 18:44:15 UTC] GET request for /productivity
+[15-Oct-2025 00:14:15 Asia/Kolkata] Year selected for productivity 2025
+[15-Oct-2025 00:14:15 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[15-Oct-2025 00:14:15 Asia/Kolkata] Query result for /productivity: {}
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 00:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 00:14:33 Asia/Kolkata] select emp_id,ename from employee is the query 
+[15-Oct-2025 00:14:33 Asia/Kolkata] get is working but error
+[15-Oct-2025 00:14:33 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[15-Oct-2025 08:41:07 UTC] GET request for /productivity
+[15-Oct-2025 14:11:07 Asia/Kolkata] Year selected for productivity 2025
+[15-Oct-2025 14:11:07 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[15-Oct-2025 14:11:07 Asia/Kolkata] Query result for /productivity: {}
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[15-Oct-2025 14:11:07 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 13:16:03 UTC] GET request for /productivity
+[17-Oct-2025 18:46:03 Asia/Kolkata] Year selected for productivity 2025
+[17-Oct-2025 18:46:03 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[17-Oct-2025 18:46:03 Asia/Kolkata] Query result for /productivity: {}
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 18:46:03 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 13:30:35 UTC] GET request for /productivity
+[17-Oct-2025 19:00:35 Asia/Kolkata] Year selected for productivity 2025
+[17-Oct-2025 19:00:35 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[17-Oct-2025 19:00:35 Asia/Kolkata] Query result for /productivity: {}
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[17-Oct-2025 19:00:35 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 06:58:46 UTC] GET request for /productivity
+[25-Oct-2025 12:28:46 Asia/Kolkata] Year selected for productivity 2025
+[25-Oct-2025 12:28:46 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[25-Oct-2025 12:28:46 Asia/Kolkata] Query result for /productivity: {}
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 12:28:46 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 14:48:15 Asia/Kolkata] select emp_id,ename from employee is the query 
+[25-Oct-2025 14:48:15 Asia/Kolkata] get is working but error
+[25-Oct-2025 14:48:15 Asia/Kolkata] query is : 
+        SELECT 
+            id, 
+            DATE(entry_time) as entry_time, 
+            lead_id, 
+            emp_id, 
+            get_employee_name(emp_id) AS employee_name,
+            get_leadname_by_leadid(lead_id) AS lead_name,
+            remark, 
+            DATE(next_update_time) as next_update_time, 
+            status
+        FROM history
+        
+    order by id desc
+    LIMIT 0, 20
+[25-Oct-2025 09:47:59 UTC] GET request for /productivity
+[25-Oct-2025 15:17:59 Asia/Kolkata] Year selected for productivity 2025
+[25-Oct-2025 15:17:59 Asia/Kolkata] Query for /productivity: SELECT 
+            DATE_FORMAT(entry_time, '%Y-%m') AS month,
+            status,
+            COUNT(*) AS total
+        FROM history
+        WHERE 
+            status IN ('Follow Up', 'Site Visit Planned', 'Site Visit Done', 'Booked', 'Inactive' ) 
+        and year(entry_time) = ?
+        GROUP BY month,status
+        ORDER BY month ASC;
+    
+[25-Oct-2025 15:17:59 Asia/Kolkata] Query result for /productivity: {}
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Done" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 89
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Site Visit Planned" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 85
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Booked" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 93
+[25-Oct-2025 15:17:59 Asia/Kolkata] PHP Warning:  Undefined array key "Follow Up" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/activities/activity_productivity.php on line 81

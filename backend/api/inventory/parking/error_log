@@ -1,0 +1,38 @@
+[08-Oct-2025 13:05:51 Asia/Kolkata] PHP Fatal error:  Uncaught Error: mysqli_stmt::bind_param(): Argument #3 could not be passed by reference in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php:90
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php(20): handlePost(Object(mysqli))
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 90
+[08-Oct-2025 13:08:13 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`uponlcln_realestate_UAT`.`parking_details`, CONSTRAINT `parking_details_ibfk_1` FOREIGN KEY (`property_id`) REFERENCES `property` (`id`) ON DELETE CASCADE) in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php:112
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php(112): mysqli_stmt->execute()
+#1 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php(20): handlePost(Object(mysqli))
+#2 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 112
+[08-Oct-2025 13:09:16 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`uponlcln_realestate_UAT`.`parking_details`, CONSTRAINT `parking_details_ibfk_1` FOREIGN KEY (`property_id`) REFERENCES `property` (`id`) ON DELETE CASCADE) in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php:112
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php(112): mysqli_stmt->execute()
+#1 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php(20): handlePost(Object(mysqli))
+#2 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 112
+[11-Oct-2025 10:55:11 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 18
+[11-Oct-2025 10:55:11 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 21
+[11-Oct-2025 10:55:11 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 24
+[11-Oct-2025 10:55:11 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 27
+[11-Oct-2025 10:55:28 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 18
+[11-Oct-2025 10:55:28 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 21
+[11-Oct-2025 10:55:28 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 24
+[11-Oct-2025 10:55:28 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 27
+[11-Oct-2025 10:56:17 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 18
+[11-Oct-2025 10:56:17 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 21
+[11-Oct-2025 10:56:17 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 24
+[11-Oct-2025 10:56:17 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 27
+[11-Oct-2025 10:58:36 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 18
+[11-Oct-2025 10:58:36 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 21
+[11-Oct-2025 10:58:36 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 24
+[11-Oct-2025 10:58:36 Asia/Kolkata] PHP Warning:  Undefined variable $method in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/parking_api.php on line 27
+[11-Oct-2025 14:09:34 Asia/Kolkata] PHP Warning:  Undefined array key "parking_code" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/booked_parking_for_customer.php on line 28
+[11-Oct-2025 14:10:15 Asia/Kolkata] PHP Warning:  Undefined array key "parking_code" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/booked_parking_for_customer.php on line 28
+[11-Oct-2025 14:19:05 Asia/Kolkata] PHP Warning:  Undefined array key "parking_code" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/booked_parking_for_customer.php on line 28
+[23-Oct-2025 12:09:24 Asia/Kolkata] PHP Warning:  Undefined array key "parking_code" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/booked_parking_for_customer.php on line 28
+[23-Oct-2025 16:16:27 Asia/Kolkata] PHP Warning:  Undefined array key "parking_code" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/parking/booked_parking_for_customer.php on line 28

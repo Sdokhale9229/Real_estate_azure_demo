@@ -1,0 +1,2 @@
+[27-Oct-2025 08:32:11 UTC] PHP Parse error:  syntax error, unexpected variable "$pdf_path_for_response", expecting ")" in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/letters/generate_payment_receipt.php on line 690
+[27-Oct-2025 14:08:21 Asia/Kolkata] Exception in generate_payment_receipt.php: Unknown column 'id' in 'where clause'

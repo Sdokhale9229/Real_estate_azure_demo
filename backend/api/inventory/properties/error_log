@@ -1,0 +1,105 @@
+[26-Oct-2025 22:34:55 Asia/Kolkata] PHP Fatal error:  Uncaught TypeError: preg_match(): Argument #2 ($subject) must be of type string, array given in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/properties/add_property.php:101
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/properties/add_property.php(101): preg_match('/^.+$/', Array)
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/properties/add_property.php on line 101
+[26-Oct-2025 22:37:46 Asia/Kolkata] PHP Warning:  Array to string conversion in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/properties/add_property.php on line 156
+[26-Oct-2025 22:39:32 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 120 is the query 
+[26-Oct-2025 22:54:12 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[26-Oct-2025 22:57:36 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[26-Oct-2025 22:57:37 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[26-Oct-2025 22:57:38 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[26-Oct-2025 22:58:59 Asia/Kolkata] SELECT DISTINCT property_category FROM property_type is the query 
+[26-Oct-2025 22:58:59 Asia/Kolkata] SELECT property_type FROM property_type is the query 
+[26-Oct-2025 22:58:59 Asia/Kolkata] SELECT amenities FROM property_amenities is the query 
+[26-Oct-2025 22:58:59 Asia/Kolkata] SELECT DISTINCT configuration FROM configuration is the query 
+[26-Oct-2025 23:02:28 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[26-Oct-2025 23:03:43 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 10:41:52 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 10:49:34 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 118 is the query 
+[27-Oct-2025 10:51:09 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 117 is the query 
+[27-Oct-2025 10:51:20 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 10:51:46 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 10:51:49 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 10:52:06 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:03:47 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:04:13 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:04:23 Asia/Kolkata] SELECT DISTINCT property_category FROM property_type is the query 
+[27-Oct-2025 11:04:23 Asia/Kolkata] SELECT property_type FROM property_type is the query 
+[27-Oct-2025 11:04:23 Asia/Kolkata] SELECT amenities FROM property_amenities is the query 
+[27-Oct-2025 11:04:23 Asia/Kolkata] SELECT DISTINCT configuration FROM configuration is the query 
+[27-Oct-2025 11:08:33 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:10:11 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:11:25 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:11:43 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:11:45 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:11:58 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:11:59 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:13:32 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:13:34 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:14:55 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:14:57 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:24:53 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 11:43:55 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 11:59:38 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 121 is the query 
+[27-Oct-2025 12:04:08 Asia/Kolkata] SELECT DISTINCT property_category FROM property_type is the query 
+[27-Oct-2025 12:04:08 Asia/Kolkata] SELECT property_type FROM property_type is the query 
+[27-Oct-2025 12:04:08 Asia/Kolkata] SELECT amenities FROM property_amenities is the query 
+[27-Oct-2025 12:04:08 Asia/Kolkata] SELECT DISTINCT configuration FROM configuration is the query 
+[27-Oct-2025 12:06:39 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 112 is the query 
+[27-Oct-2025 12:08:37 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:09:45 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:10:51 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:13:53 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 113 is the query 
+[27-Oct-2025 12:29:04 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:32:51 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:32:52 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:32:53 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:32:54 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:32:55 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:32:56 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:33:20 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:33:21 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:33:22 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:33:23 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:39:36 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:39:47 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:11 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:15 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:25 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:33 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:50 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:51 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:40:52 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:41:30 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:41:31 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:41:40 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:41:41 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:41:42 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:42:05 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:42:06 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:11 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:12 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:38 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:39 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:40 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:41 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:42 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:43 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:44 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:43:45 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:47:50 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:03 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:30 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:31 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:36 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:37 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:38 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:39 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:40 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 12:48:41 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 13:11:04 Asia/Kolkata] SELECT plan_name, plan_file_path FROM property_plan WHERE property_id = 119 is the query 
+[27-Oct-2025 13:11:27 Asia/Kolkata] SELECT DISTINCT property_category FROM property_type is the query 
+[27-Oct-2025 13:11:27 Asia/Kolkata] SELECT property_type FROM property_type is the query 
+[27-Oct-2025 13:11:27 Asia/Kolkata] SELECT amenities FROM property_amenities is the query 
+[27-Oct-2025 13:11:27 Asia/Kolkata] SELECT DISTINCT configuration FROM configuration is the query 

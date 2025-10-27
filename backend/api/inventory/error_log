@@ -1,0 +1,4241 @@
+[25-Oct-2025 22:35:04 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'where clause' in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php:40
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php(40): mysqli_query(Object(mysqli), 'SELECT COUNT(*)...')
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php on line 40
+[25-Oct-2025 22:38:07 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 22:38:07 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 22:41:44 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'date_field' in 'where clause' in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php:41
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php(41): mysqli_query(Object(mysqli), 'SELECT COUNT(*)...')
+#1 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php(56): queryThisAndLastWeek(Object(mysqli), 'SELECT COUNT(*)...')
+#2 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/get_inventory_cards.php on line 41
+[25-Oct-2025 22:55:42 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 22:55:42 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 22:55:58 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 22:55:58 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:01:22 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:01:22 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:05:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:05:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:07:44 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:07:44 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:14:36 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:14:44 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:14:44 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:16:12 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:01 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:07 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:07 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:13 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:17 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:19 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:20 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:22 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:24 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:36 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:37 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:19:39 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:20:19 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:23:36 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:23:46 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:23:46 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[25-Oct-2025 23:23:51 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 20, 20 is the query 
+[26-Oct-2025 11:09:17 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 11:09:17 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 13:22:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 13:24:13 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 13:24:13 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 13:24:29 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 13:24:29 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 13:48:28 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:14:27 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:14:27 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:15:07 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:15:07 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:15:26 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:15:26 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:16:56 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:16:56 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:18:18 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:18:18 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:38:45 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:38:45 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:39:15 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 22:39:15 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 23:02:20 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 23:02:20 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 23:02:40 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[26-Oct-2025 23:02:40 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 10:49:19 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 10:49:19 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 10:51:05 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 10:51:05 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 10:51:16 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 10:51:16 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:04:05 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:04:05 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:12:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:12:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:24:48 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:24:48 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:59:03 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:59:03 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:59:32 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 11:59:32 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:00:33 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:00:33 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:13:46 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:13:46 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:43:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:43:41 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:57:46 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:57:46 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 12:58:21 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 20, 20 is the query 
+[27-Oct-2025 13:04:57 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 13:04:57 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 13:10:51 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 13:10:51 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 13:11:27 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 
+[27-Oct-2025 13:11:27 Asia/Kolkata] SELECT property.id,
+                    null as cover,
+                    property.name AS title,
+                    property.city AS location,
+                    type as propertytype,
+                    category,
+                    property.name as builder,
+                    amenities as accessibilityFeatures,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.configuration SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as configuration,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT flat.amount SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as price,
+                    (
+                        SELECT GROUP_CONCAT(DISTINCT ROUND(flat.sales_area, 0)SEPARATOR ', ')
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                    ) as sqft,
+                    description,
+                    CASE 
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id
+                        ) THEN 'Available'
+                        WHEN NOT EXISTS (
+                        SELECT 1
+                        FROM flat
+                        WHERE flat.property_id = property.id AND flat.status = 'Available'
+                        ) THEN 'Sold'
+                        ELSE 'Available'
+                    END as status,
+                    areamin,
+                    areamax,
+                    costmin,
+                    costmax,
+                    city
+                FROM property
+                LEFT JOIN flat ON property.id = flat.property_id
+    GROUP BY property.id
+    ORDER BY property.entry_time DESC
+    LIMIT 0, 20 is the query 

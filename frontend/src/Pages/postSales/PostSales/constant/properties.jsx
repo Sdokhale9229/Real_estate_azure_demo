@@ -1,0 +1,188 @@
+  const properties = [
+    {
+      id: 1,
+      regId:1011,
+      clientName: "Aneeket Vispute",
+      propertyName: "Sai Sagar",
+      configurations: 2,
+      wing:'A',
+      flatno:103, 
+      pendingAmount: 43000,
+      nextCallDate: '2024-11-13T14:24',
+      location: "Mumbai",
+      status: "Pending",
+      comment:'call in some time',
+      mobile: '9833746777',
+      mail: 'visputeaneeket404@gmail.com',
+      coordinates: [19.076, 72.8777]
+    },
+    {
+      id: 2,
+      regId:1012,
+      clientName: "Neha Patel",
+      propertyName: "Skyline Heights",
+      configurations: 3,
+      wing:'C',
+      flatno:102, 
+      pendingAmount: 43000,
+      nextCallDate: '2024-11-13T12:51',
+      location: "Pune",
+      status: "Token",
+      comment:'collect tomorrow',
+      mobile: '9833746777',
+      mail: 'visputeaneeket404@gmail.com',
+      coordinates: [19.076, 72.8777]
+    },
+  {
+    id: 3,
+    regId:1013,
+    clientName: "Vikram Singh",
+    propertyName: "Ocean View",
+    configurations: 4,
+    wing:'D',
+    flatno:103, 
+    pendingAmount: 79000,
+    comment:'upgrade flat',
+    nextCallDate: '2024-11-13T12:52',
+    location: "Chennai",
+    status: "completed",
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+  {
+    id: 4,
+    regId:1014,
+    clientName: "Sanjay Kumar",
+    propertyName: "Ocean View",
+    configurations: 1,
+    wing:'B',
+    flatno:104, 
+    pendingAmount: 54000,
+    nextCallDate: '2024-15-12T15:55',
+    location: "Bangalore",
+    status: "Cancelled",
+    comment:'collect today',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+    
+  },
+  {
+    id: 5,
+    regId:1015,
+    clientName: "Aisha Khan",
+    propertyName: "Silver Sands",
+    configurations: 5,
+    wing:'E',
+    flatno:105, 
+    pendingAmount: 210000,
+    nextCallDate: '2024-11-12T19:32',
+    location: "Hyderabad",
+    status: "Pending",
+    comment:'loan remaining',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+  {
+    id: 6,
+    regId:1016,
+    clientName: "kartik Dogra",
+    propertyName: "Emerald Enclave",
+    configurations: 3,
+    wing:'A',
+    flatno:106, 
+    pendingAmount: 43000,
+    nextCallDate: '2024-11-12T19:36',
+    location: "Kolkata",
+    status: "Token",
+    comment:'token received',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+  {
+    id: 7,
+    regId:1017,
+    clientName: "Priya Desai",
+    propertyName: "Sunset Towers",
+    configurations: 2,
+    wing:'C',
+    flatno:107, 
+    pendingAmount: 83000,
+    nextCallDate: '2024-11-12T19:36',
+    location: "Ahmedabad",
+    status: "completed",
+    comment:'payment done',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+  {
+    id: 8,
+    regId:1018,
+    clientName: "Amit Mehta",
+    propertyName: "Ocean View",
+    configurations: 6,
+    wing:'A',
+    flatno:108, 
+    pendingAmount: 65000,
+    nextCallDate: '2024-11-19T15:55',
+    location: "Jaipur",
+    status: "Cancelled",
+    comment:'unhappy',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+  {
+    id: 9,
+    regId:1019,
+    clientName: "Deepak Joshi",
+    propertyName: "Royal Residency",
+    configurations: 4,
+    wing:'R',
+    flatno:109, 
+    pendingAmount: 43000,
+    nextCallDate: '2024-11-20T15:55',
+    location: "Delhi",
+    status: "Pending",
+    comment:'take tomorrow',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+  {
+    id: 10,
+    regId:1020,
+    clientName: "Simran Kaur",
+    propertyName: "Ocean View",
+    configurations: 1,
+    wing:'F',
+    flatno:110, 
+    pendingAmount: 32000,
+    nextCallDate: '2024-11-08T15:55',
+    location: "Mumbai",
+    status: "Token",
+    comment:'token received',
+    mobile: '9833746777',
+    mail: 'visputeaneeket404@gmail.com',
+    coordinates: [19.076, 72.8777]
+  },
+];
+
+export default properties;
+
+
+
+// const properties = [
+//   {
+
+// },
+// {
+
+// },
+
+// ];
+//  export default properties;

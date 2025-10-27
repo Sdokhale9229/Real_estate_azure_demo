@@ -1,0 +1,485 @@
+[14-Aug-2025 18:44:20 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 18:44:20 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 18:44:20 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 18:44:20 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 18:44:45 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 18:44:45 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 18:44:45 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 18:44:45 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 18:46:16 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 18:46:16 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 18:46:16 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 18:46:16 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 18:46:51 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 18:46:51 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 18:46:51 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 18:46:51 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 19:19:52 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 19:19:52 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 19:19:52 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 19:19:52 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 19:20:10 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 19:20:10 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 19:20:10 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 19:20:10 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 19:20:22 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 19:20:22 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 19:20:22 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 19:20:22 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 19:23:10 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 19:23:10 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 19:23:10 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 19:23:10 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 19:23:19 Asia/Kolkata] ----------------edit mode--------------------
+[14-Aug-2025 19:23:19 Asia/Kolkata] [{"id":null,"wingName":"A","floorsCount":"10","flatsCount":0}]
+[14-Aug-2025 19:23:19 Asia/Kolkata] ----------------delete mode--------------------
+[14-Aug-2025 19:23:19 Asia/Kolkata] SELECT id from wing where property_id = 82 is the query 
+[14-Aug-2025 19:23:19 Asia/Kolkata] ----------------add mode--------------------
+[14-Aug-2025 19:23:19 Asia/Kolkata] Filtered new wings: [{"id":null,"wingName":"A","floorsCount":"10","flatsCount":0}]
+[14-Aug-2025 19:23:19 Asia/Kolkata] Processing wing: {"id":null,"wingName":"A","floorsCount":"10","flatsCount":0}
+[14-Aug-2025 19:23:19 Asia/Kolkata] Insert query: INSERT INTO wing (property_id, name, total_floors) VALUES (82, 'A', 10)
+[14-Aug-2025 19:23:19 Asia/Kolkata] Insert successful.
+[14-Aug-2025 19:23:19 Asia/Kolkata] result is true
+[14-Aug-2025 19:23:21 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 19:23:21 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 19:23:21 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 19:23:21 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Aug-2025 19:27:14 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=82 is the query 
+[14-Aug-2025 19:27:14 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Aug-2025 19:27:14 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Aug-2025 19:27:14 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[03-Sep-2025 17:09:43 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[03-Sep-2025 17:09:43 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[03-Sep-2025 17:09:43 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[03-Sep-2025 17:09:43 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[21-Sep-2025 11:52:21 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[21-Sep-2025 11:52:21 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[21-Sep-2025 11:52:21 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[21-Sep-2025 11:52:21 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[30-Sep-2025 10:56:57 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[30-Sep-2025 10:56:57 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[30-Sep-2025 10:56:57 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[30-Sep-2025 10:56:57 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[08-Oct-2025 15:22:52 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[08-Oct-2025 15:22:52 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[08-Oct-2025 15:22:52 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[08-Oct-2025 15:22:52 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[08-Oct-2025 15:32:57 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[08-Oct-2025 15:32:57 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[08-Oct-2025 15:32:57 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[08-Oct-2025 15:32:57 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[08-Oct-2025 15:45:05 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[08-Oct-2025 15:45:05 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[08-Oct-2025 15:45:05 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[08-Oct-2025 15:45:05 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[14-Oct-2025 23:57:09 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[14-Oct-2025 23:57:09 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[14-Oct-2025 23:57:09 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[14-Oct-2025 23:57:09 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[15-Oct-2025 14:02:09 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=80 is the query 
+[15-Oct-2025 14:02:09 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[15-Oct-2025 14:02:09 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[15-Oct-2025 14:02:09 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[15-Oct-2025 14:02:31 Asia/Kolkata] ----------------edit mode--------------------
+[15-Oct-2025 14:02:31 Asia/Kolkata] [{"id":null,"wingName":"A","floorsCount":"10","flatsCount":0},{"id":null,"wingName":"B","floorsCount":"10","flatsCount":0}]
+[15-Oct-2025 14:02:31 Asia/Kolkata] ----------------delete mode--------------------
+[15-Oct-2025 14:02:31 Asia/Kolkata] SELECT id from wing where property_id = 80 is the query 
+[15-Oct-2025 14:02:31 Asia/Kolkata] ----------------add mode--------------------
+[15-Oct-2025 14:02:31 Asia/Kolkata] Filtered new wings: [{"id":null,"wingName":"A","floorsCount":"10","flatsCount":0},{"id":null,"wingName":"B","floorsCount":"10","flatsCount":0}]
+[15-Oct-2025 14:02:31 Asia/Kolkata] Processing wing: {"id":null,"wingName":"A","floorsCount":"10","flatsCount":0}
+[15-Oct-2025 14:02:31 Asia/Kolkata] Processing wing: {"id":null,"wingName":"B","floorsCount":"10","flatsCount":0}
+[15-Oct-2025 14:02:31 Asia/Kolkata] Insert query: INSERT INTO wing (property_id, name, total_floors) VALUES (80, 'A', 10),(80, 'B', 10)
+[15-Oct-2025 14:02:31 Asia/Kolkata] Insert successful.
+[15-Oct-2025 14:02:31 Asia/Kolkata] result is true
+[15-Oct-2025 14:03:02 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=80 is the query 
+[15-Oct-2025 14:03:02 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[15-Oct-2025 14:03:02 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[15-Oct-2025 14:03:02 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[15-Oct-2025 14:03:14 Asia/Kolkata] ----------------edit mode--------------------
+[15-Oct-2025 14:03:14 Asia/Kolkata] [{"id":96,"wingName":"A","floorsCount":10,"flatsCount":0},{"id":97,"wingName":"B","floorsCount":10,"flatsCount":0},{"id":null,"wingName":"C","floorsCount":"10","flatsCount":0}]
+[15-Oct-2025 14:03:14 Asia/Kolkata] ----------------delete mode--------------------
+[15-Oct-2025 14:03:14 Asia/Kolkata] SELECT id from wing where property_id = 80 is the query 
+[15-Oct-2025 14:03:14 Asia/Kolkata] ----------------add mode--------------------
+[15-Oct-2025 14:03:14 Asia/Kolkata] Filtered new wings: {"2":{"id":null,"wingName":"C","floorsCount":"10","flatsCount":0}}
+[15-Oct-2025 14:03:14 Asia/Kolkata] Processing wing: {"id":null,"wingName":"C","floorsCount":"10","flatsCount":0}
+[15-Oct-2025 14:03:14 Asia/Kolkata] Insert query: INSERT INTO wing (property_id, name, total_floors) VALUES (80, 'C', 10)
+[15-Oct-2025 14:03:14 Asia/Kolkata] Insert successful.
+[15-Oct-2025 14:03:14 Asia/Kolkata] result is true
+[15-Oct-2025 14:16:17 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=80 is the query 
+[15-Oct-2025 14:16:17 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[15-Oct-2025 14:16:17 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[15-Oct-2025 14:16:17 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[15-Oct-2025 14:16:24 Asia/Kolkata] ----------------edit mode--------------------
+[15-Oct-2025 14:16:24 Asia/Kolkata] [{"id":96,"wingName":"A","floorsCount":10,"flatsCount":0},{"id":97,"wingName":"B","floorsCount":10,"flatsCount":0},{"id":98,"wingName":"C","floorsCount":10,"flatsCount":0}]
+[15-Oct-2025 14:16:24 Asia/Kolkata] ----------------delete mode--------------------
+[15-Oct-2025 14:16:24 Asia/Kolkata] SELECT id from wing where property_id = 80 is the query 
+[15-Oct-2025 14:16:24 Asia/Kolkata] ----------------add mode--------------------
+[15-Oct-2025 14:16:24 Asia/Kolkata] Filtered new wings: []
+[15-Oct-2025 14:16:24 Asia/Kolkata] No new wings to add.
+[15-Oct-2025 14:16:24 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/wing/edit.php on line 130
+[15-Oct-2025 14:16:24 Asia/Kolkata] result is null
+[15-Oct-2025 14:17:39 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[15-Oct-2025 14:17:39 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[15-Oct-2025 14:17:39 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[15-Oct-2025 14:17:39 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 14:02:22 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[22-Oct-2025 14:02:22 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 14:02:22 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 14:02:22 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 14:03:44 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[22-Oct-2025 14:03:44 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 14:03:44 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 14:03:44 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 14:04:07 Asia/Kolkata] ----------------edit mode--------------------
+[22-Oct-2025 14:04:07 Asia/Kolkata] [{"id":null,"wingName":"A","floorsCount":"3","flatsCount":0},{"id":null,"wingName":"B","floorsCount":"3","flatsCount":0}]
+[22-Oct-2025 14:04:07 Asia/Kolkata] ----------------delete mode--------------------
+[22-Oct-2025 14:04:07 Asia/Kolkata] SELECT id from wing where property_id = 86 is the query 
+[22-Oct-2025 14:04:07 Asia/Kolkata] ----------------add mode--------------------
+[22-Oct-2025 14:04:07 Asia/Kolkata] Filtered new wings: [{"id":null,"wingName":"A","floorsCount":"3","flatsCount":0},{"id":null,"wingName":"B","floorsCount":"3","flatsCount":0}]
+[22-Oct-2025 14:04:07 Asia/Kolkata] Processing wing: {"id":null,"wingName":"A","floorsCount":"3","flatsCount":0}
+[22-Oct-2025 14:04:07 Asia/Kolkata] Processing wing: {"id":null,"wingName":"B","floorsCount":"3","flatsCount":0}
+[22-Oct-2025 14:04:07 Asia/Kolkata] Insert query: INSERT INTO wing (property_id, name, total_floors) VALUES (86, 'A', 3),(86, 'B', 3)
+[22-Oct-2025 14:04:07 Asia/Kolkata] Insert successful.
+[22-Oct-2025 14:04:07 Asia/Kolkata] result is true
+[22-Oct-2025 21:26:43 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[22-Oct-2025 21:26:43 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 21:26:43 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 21:26:43 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 21:37:07 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[22-Oct-2025 21:37:07 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 21:37:07 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 21:37:07 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 21:45:31 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[22-Oct-2025 21:45:31 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 21:45:31 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 21:45:31 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 21:46:43 Asia/Kolkata] ----------------edit mode--------------------
+[22-Oct-2025 21:46:43 Asia/Kolkata] [{"id":99,"wingName":"A","floorsCount":3,"flatsCount":0},{"id":100,"wingName":"B","floorsCount":3,"flatsCount":0}]
+[22-Oct-2025 21:46:43 Asia/Kolkata] ----------------delete mode--------------------
+[22-Oct-2025 21:46:43 Asia/Kolkata] SELECT id from wing where property_id = 86 is the query 
+[22-Oct-2025 21:46:43 Asia/Kolkata] ----------------add mode--------------------
+[22-Oct-2025 21:46:43 Asia/Kolkata] Filtered new wings: []
+[22-Oct-2025 21:46:43 Asia/Kolkata] No new wings to add.
+[22-Oct-2025 21:46:43 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/wing/edit.php on line 130
+[22-Oct-2025 21:46:43 Asia/Kolkata] result is null
+[22-Oct-2025 21:51:46 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[22-Oct-2025 21:51:46 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 21:51:46 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 21:51:46 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[22-Oct-2025 23:21:52 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=79 is the query 
+[22-Oct-2025 23:21:52 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[22-Oct-2025 23:21:52 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[22-Oct-2025 23:21:52 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 10:12:25 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 10:12:25 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 10:12:25 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 10:12:25 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 10:12:41 Asia/Kolkata] ----------------edit mode--------------------
+[23-Oct-2025 10:12:41 Asia/Kolkata] [{"id":99,"wingName":"A","floorsCount":3,"flatsCount":0},{"id":100,"wingName":"B","floorsCount":3,"flatsCount":0}]
+[23-Oct-2025 10:12:41 Asia/Kolkata] ----------------delete mode--------------------
+[23-Oct-2025 10:12:41 Asia/Kolkata] SELECT id from wing where property_id = 86 is the query 
+[23-Oct-2025 10:12:41 Asia/Kolkata] ----------------add mode--------------------
+[23-Oct-2025 10:12:41 Asia/Kolkata] Filtered new wings: []
+[23-Oct-2025 10:12:41 Asia/Kolkata] No new wings to add.
+[23-Oct-2025 10:12:41 Asia/Kolkata] PHP Warning:  Undefined variable $result in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/inventory/wing/edit.php on line 130
+[23-Oct-2025 10:12:41 Asia/Kolkata] result is null
+[23-Oct-2025 10:13:59 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 10:13:59 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 10:13:59 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 10:13:59 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:00:19 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 11:00:19 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:00:19 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:00:19 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:04:23 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 11:04:23 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:04:23 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:04:23 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:11:51 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:11:53 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 11:11:53 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:11:53 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:11:53 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:12:21 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 11:12:21 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:12:21 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:12:21 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 11:16:11 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=84 is the query 
+[23-Oct-2025 11:16:11 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 11:16:11 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 11:16:11 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[23-Oct-2025 13:02:19 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=86 is the query 
+[23-Oct-2025 13:02:19 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[23-Oct-2025 13:02:19 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[23-Oct-2025 13:02:19 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[24-Oct-2025 16:42:47 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=87 is the query 
+[24-Oct-2025 16:42:47 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[24-Oct-2025 16:42:47 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[24-Oct-2025 16:42:47 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[24-Oct-2025 16:45:53 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=87 is the query 
+[24-Oct-2025 16:45:53 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[24-Oct-2025 16:45:53 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[24-Oct-2025 16:45:53 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[24-Oct-2025 16:46:23 Asia/Kolkata] ----------------edit mode--------------------
+[24-Oct-2025 16:46:23 Asia/Kolkata] [{"id":null,"wingName":"A","floorsCount":"15","flatsCount":0},{"id":null,"wingName":"B","floorsCount":"20","flatsCount":0}]
+[24-Oct-2025 16:46:23 Asia/Kolkata] ----------------delete mode--------------------
+[24-Oct-2025 16:46:23 Asia/Kolkata] SELECT id from wing where property_id = 87 is the query 
+[24-Oct-2025 16:46:23 Asia/Kolkata] ----------------add mode--------------------
+[24-Oct-2025 16:46:23 Asia/Kolkata] Filtered new wings: [{"id":null,"wingName":"A","floorsCount":"15","flatsCount":0},{"id":null,"wingName":"B","floorsCount":"20","flatsCount":0}]
+[24-Oct-2025 16:46:23 Asia/Kolkata] Processing wing: {"id":null,"wingName":"A","floorsCount":"15","flatsCount":0}
+[24-Oct-2025 16:46:23 Asia/Kolkata] Processing wing: {"id":null,"wingName":"B","floorsCount":"20","flatsCount":0}
+[24-Oct-2025 16:46:23 Asia/Kolkata] Insert query: INSERT INTO wing (property_id, name, total_floors) VALUES (87, 'A', 15),(87, 'B', 20)
+[24-Oct-2025 16:46:23 Asia/Kolkata] Insert successful.
+[24-Oct-2025 16:46:23 Asia/Kolkata] result is true
+[25-Oct-2025 13:29:49 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=87 is the query 
+[25-Oct-2025 13:29:49 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[25-Oct-2025 13:29:49 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[25-Oct-2025 13:29:49 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[26-Oct-2025 22:15:13 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=119 is the query 
+[26-Oct-2025 22:15:13 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[26-Oct-2025 22:15:13 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[26-Oct-2025 22:15:13 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[26-Oct-2025 22:39:01 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=120 is the query 
+[26-Oct-2025 22:39:01 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[26-Oct-2025 22:39:01 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[26-Oct-2025 22:39:01 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[27-Oct-2025 11:59:11 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=121 is the query 
+[27-Oct-2025 11:59:11 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[27-Oct-2025 11:59:11 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[27-Oct-2025 11:59:11 Asia/Kolkata] SELECT amenities from property_amenities is the query 
+[27-Oct-2025 12:00:41 Asia/Kolkata] SELECT 
+                id,
+                name as wingName,
+                coalesce(total_floors, 0) as floorsCount,
+                coalesce(total_flats, 0) as flatsCount
+            from wing where property_id=121 is the query 
+[27-Oct-2025 12:00:41 Asia/Kolkata] SELECT DISTINCT(property_type) FROM property_type is the query 
+[27-Oct-2025 12:00:41 Asia/Kolkata] SELECT DISTINCT(property_category) FROM property_type is the query 
+[27-Oct-2025 12:00:41 Asia/Kolkata] SELECT amenities from property_amenities is the query 

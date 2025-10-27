@@ -1,0 +1,33 @@
+/* Dropdown animation */
+.dropdown-enter {
+  opacity: 0;
+  transform: scaleY(0);
+  transform-origin: top; /* Ensure it expands downward */
+}
+.dropdown-enter-active {
+  opacity: 1;
+  transform: scaleY(1);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+.dropdown-exit {
+  opacity: 1;
+  transform: scaleY(1);
+}
+.dropdown-exit-active {
+  opacity: 0;
+  transform: scaleY(0);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.searchWrapper input {
+  font-size: 16px !important;
+  padding: 5px !important;
+}
+
+.searchWrapper {
+  border: 1px solid #6e76e5 !important;
+  border-radius: 10px !important;
+  min-height: 50px;
+  padding: 5px;
+  position: relative;
+}

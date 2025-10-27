@@ -1,0 +1,7 @@
+[08-Sep-2025 15:40:53 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(PARTITION BY customer_id ORDER BY id DESC) as rn
+    FROM history_post
+) hp O' at line 28 in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/customer/customer_details/get_customer_list.php:42
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/customer/customer_details/get_customer_list.php(42): mysqli->query('SELECT \r\n    c....')
+#1 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/customer/customer_details/get_customer_list.php on line 42

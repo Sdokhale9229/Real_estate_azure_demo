@@ -1,0 +1,15 @@
+.calendar-container {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.calendar-container.fade-out {
+  opacity: 0;
+  transform: scale(0.95); /* Optional: adds a shrinking effect */
+}
+
+.calendar-container.fade-in {
+  opacity: 1;
+  transform: scale(1);
+}

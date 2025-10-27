@@ -1,0 +1,2001 @@
+[05-Sep-2025 16:02:58 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:02:58 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.user_id,
+            get_employee_name(kc.user_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:02:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'kc.user_id' in 'field list' in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/components/utils.php:248
+Stack trace:
+#0 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/components/utils.php(248): mysqli_prepare(Object(mysqli), '\r\n        SELEC...')
+#1 /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/kyc/kyc_details.php(58): query_call_all_rows(Object(mysqli), '\r\n        SELEC...')
+#2 {main}
+  thrown in /home4/uponlcln/public_html/uponly_one_realestate_uat_backend/api/components/utils.php on line 248
+[05-Sep-2025 16:05:27 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:05:27 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:32:05 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:32:05 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:36:04 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:36:04 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:36:30 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:36:30 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:37:51 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:37:51 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:38:12 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:38:12 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 16:41:38 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 16:41:38 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:21:48 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:21:48 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:21:57 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:21:57 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:22:14 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:22:14 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:22:35 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:22:35 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:23:51 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:23:51 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:24:22 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:24:22 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:24:25 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:24:25 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:24:40 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:24:40 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:24:40 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:24:40 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:24:41 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:24:41 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:24:42 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:24:42 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:25:28 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:25:28 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:25:28 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:25:28 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:25:36 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:25:36 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:25:49 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:25:49 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:26:21 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:26:21 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:26:22 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:26:22 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:27:36 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:27:36 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[05-Sep-2025 17:28:04 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[05-Sep-2025 17:28:04 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 12:44:17 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 12:44:17 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 12:44:51 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 12:44:51 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 12:45:13 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 12:45:13 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 12:45:16 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 12:45:16 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 12:45:19 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 12:45:19 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:22:16 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:22:16 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:39:15 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:39:15 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:49:35 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:49:35 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:50:53 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:50:53 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:50:54 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:50:54 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:51:25 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:51:25 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:51:52 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:51:52 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:05 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:05 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:12 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:12 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:36 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:36 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:46 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:46 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:50 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:50 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:51 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:51 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:53:59 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:53:59 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:54:04 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:54:04 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:54:33 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:54:33 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:55:02 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:55:02 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:56:20 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:56:20 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:57:06 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:57:06 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:57:08 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:57:08 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:57:18 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:57:18 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:57:48 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:57:48 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:57:51 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:57:51 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:57:52 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:57:52 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:08 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:08 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:09 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:09 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:13 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:13 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:25 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:25 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:37 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:37 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:38 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:38 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:58:49 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:58:49 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:59:16 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:59:16 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:59:37 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:59:37 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 15:59:53 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 15:59:53 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:00:07 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:00:07 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:00:30 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:00:30 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:00:41 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:00:41 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:00:47 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:00:47 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:00:52 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:00:52 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:01:04 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:01:04 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:03:59 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:03:59 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:04:03 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 4
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:04:03 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 4
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:04:07 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 3
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:04:07 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 3
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:04:11 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:04:11 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:04:41 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:04:41 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:04:49 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:04:49 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:08:35 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:08:35 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:09:00 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:09:00 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:09:13 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:09:13 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:09:13 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:09:13 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 16:19:50 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 16:19:50 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 17:22:30 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 5
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 17:22:30 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 5
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 17:33:48 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 17:33:48 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 17:34:14 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 17:34:14 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 17:34:28 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 17:34:28 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 17:37:30 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 17:37:30 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[06-Sep-2025 17:40:13 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[06-Sep-2025 17:40:13 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[21-Sep-2025 11:55:58 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 7
+        ORDER BY kd.document_type
+     is the query 
+[21-Sep-2025 11:55:58 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 7
+        ORDER BY kc.created_at ASC
+     is the query 
+[21-Sep-2025 11:56:30 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 2
+        ORDER BY kd.document_type
+     is the query 
+[21-Sep-2025 11:56:30 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 2
+        ORDER BY kc.created_at ASC
+     is the query 
+[14-Oct-2025 23:23:04 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 9
+        ORDER BY kd.document_type
+     is the query 
+[14-Oct-2025 23:23:04 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 9
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 00:03:18 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 10
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 00:03:18 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 10
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 00:03:46 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 10
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 00:03:46 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 10
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 00:03:49 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 10
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 00:03:49 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 10
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 14:12:37 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 10
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 14:12:37 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 10
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 15:22:12 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 11
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 15:22:12 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 11
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 15:40:05 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 11
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 15:40:05 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 11
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 15:40:54 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 11
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 15:40:54 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 11
+        ORDER BY kc.created_at ASC
+     is the query 
+[15-Oct-2025 16:24:50 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 12
+        ORDER BY kd.document_type
+     is the query 
+[15-Oct-2025 16:24:50 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 12
+        ORDER BY kc.created_at ASC
+     is the query 
+[17-Oct-2025 17:44:56 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 13
+        ORDER BY kd.document_type
+     is the query 
+[17-Oct-2025 17:44:56 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 13
+        ORDER BY kc.created_at ASC
+     is the query 
+[17-Oct-2025 17:45:55 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 13
+        ORDER BY kd.document_type
+     is the query 
+[17-Oct-2025 17:45:55 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 13
+        ORDER BY kc.created_at ASC
+     is the query 
+[24-Oct-2025 18:15:49 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 22
+        ORDER BY kd.document_type
+     is the query 
+[24-Oct-2025 18:15:49 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 22
+        ORDER BY kc.created_at ASC
+     is the query 
+[24-Oct-2025 18:16:57 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 22
+        ORDER BY kd.document_type
+     is the query 
+[24-Oct-2025 18:16:57 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 22
+        ORDER BY kc.created_at ASC
+     is the query 
+[24-Oct-2025 18:28:57 Asia/Kolkata] 
+        SELECT 
+            kd.*
+        FROM kyc_documents kd
+        WHERE kd.kyc_application_id = 22
+        ORDER BY kd.document_type
+     is the query 
+[24-Oct-2025 18:28:57 Asia/Kolkata] 
+        SELECT 
+            kc.id,
+            kc.message,
+            kc.comment_type,
+            kc.created_at,
+            kc.emp_id,
+            get_employee_name(kc.emp_id) AS user_name
+        FROM kyc_comments kc
+        WHERE kc.kyc_application_id = 22
+        ORDER BY kc.created_at ASC
+     is the query 
